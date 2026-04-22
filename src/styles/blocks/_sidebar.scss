@@ -1,0 +1,16 @@
+.sidebar {
+  overflow-y: auto;
+  z-index: 100;
+  width: var(--break-1);
+  transition: var(--transition);
+  overflow-y: auto;
+}
+
+.sidebar[data-opened='false'] {
+  width: 0px;
+  padding: 0px;
+}
+
+.sidebar button[data-type='delete'] {
+  margin-top: auto;
+}

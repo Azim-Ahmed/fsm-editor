@@ -1,0 +1,52 @@
+$feo-colors: (
+  'gray-100': #fafafa,
+  'gray-200': #e5eaed,
+  'gray-300': #a7b1bc,
+  'gray-400': #29333a,
+  'gray-500': #0e141e,
+  'blue': #5467ff,
+  'blue-dark': #2e43eb,
+  'red': #ff0056,
+  'red-dark': #d00046,
+);
+
+$feo-fluid: false;
+
+$light-theme: (
+  'front': 'gray-500',
+  'back': 'gray-100',
+  'back-secondary': 'gray-200',
+  'transition': 'gray-400',
+);
+
+$dark-theme: (
+  'front': 'gray-100',
+  'back': 'gray-500',
+  'back-secondary': 'gray-400',
+  'transition': 'gray-300',
+);
+
+$feo-themes: (
+  'dark': $dark-theme,
+  'light': $light-theme,
+);
+
+// Size system
+$feo-breakpoints: (
+  '00': 6rem,
+  '0': 15rem,
+  '1': 20rem,
+  '2': 30rem,
+  '3': 40rem,
+  '4': 52.5rem,
+  '5': 75rem,
+);
+
+:root {
+  // box-shadow
+  --elevation-1: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --elevation-2: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --elevation-3: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}

@@ -1,0 +1,54 @@
+{
+  "name": "fsm-editor",
+  "version": "0.10.1",
+  "private": true,
+  "dependencies": {
+    "@crinkles/digl": "^0.4.0",
+    "@crinkles/feo": "^2.2.4",
+    "@crinkles/fsm": "^0.10.3",
+    "@crinkles/pubbel": "^2.1.0",
+    "@testing-library/jest-dom": "^5.11.4",
+    "@testing-library/react": "^11.1.0",
+    "@testing-library/user-event": "^12.1.10",
+    "downloadjs": "^1.4.7",
+    "html-to-image": "^1.6.2",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-flow-renderer": "^9.5.4",
+    "react-icons": "^4.2.0",
+    "react-scripts": "4.0.3"
+  },
+  "devDependencies": {
+    "babel-eslint": "^10.1.0",
+    "eslint-config-prettier": "^7.0.0",
+    "eslint-config-react-app": "^6.0.0",
+    "eslint-plugin-jsx-a11y": "^6.4.1",
+    "eslint-plugin-prettier": "^3.2.0",
+    "eslint-plugin-react-hooks": "^4.2.0",
+    "eslint-plugin-unused-imports": "^1.1.1",
+    "postcss-custom-properties": "^10.0.0",
+    "prettier": "^2.2.1",
+    "sass": "^1.35.2"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "resolutions": {
+    "react-scripts/postcss-preset-env/postcss-custom-properties": "^10.0.0"
+  }
+}
